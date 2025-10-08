@@ -16,7 +16,7 @@ export function HeroSection() {
           Passionate about building innovative solutions and leveraging technology to solve real-world problems.
         </p>
         <div className="flex items-center justify-center gap-4">
-          <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
             <a href="mailto:rohitpanaganti123@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
               Email Me
