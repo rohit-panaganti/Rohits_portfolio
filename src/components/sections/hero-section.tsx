@@ -1,0 +1,35 @@
+import { Button } from "@/components/ui/button";
+import { Mail, Linkedin } from "lucide-react";
+import Link from "next/link";
+
+export function HeroSection() {
+  return (
+    <section id="home" className="relative h-screen flex items-center justify-center text-center overflow-hidden">
+      <div className="container mx-auto px-4 z-10">
+        <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-fade-in-down">
+          Panaganti Rohit
+        </h1>
+        <p className="text-xl md:text-2xl text-foreground/80 font-medium mb-8">
+          Computer Science Graduate | Software Developer
+        </p>
+        <p className="max-w-2xl mx-auto text-foreground/60 mb-12">
+          Passionate about building innovative solutions and leveraging technology to solve real-world problems.
+        </p>
+        <div className="flex items-center justify-center gap-4">
+          <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+            <Link href="mailto:rohitpanaganti123@gmail.com">
+              <Mail className="mr-2 h-4 w-4" />
+              Email Me
+            </Link>
+          </Button>
+          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
+            <Link href="https://www.linkedin.com/in/panaganti-rohit-b0161a221/" target="_blank" rel="noopener noreferrer">
+              <Linkedin className="mr-2 h-4 w-4" />
+              LinkedIn
+            </Link>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
