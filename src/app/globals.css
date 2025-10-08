@@ -90,72 +90,41 @@
 
 @keyframes animStar {
   from {
-    transform: translateY(0px);
+    opacity: 0;
   }
   to {
-    transform: translateY(-2000px);
+    opacity: 1;
   }
+}
+
+.stars, .stars2, .stars3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent;
+  animation-name: animStar;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
 }
 
 .stars {
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 1px;
   height: 1px;
-  background: transparent;
   box-shadow: multiple-box-shadow(700);
-  animation: animStar 200s linear infinite;
-}
-
-.stars:after {
-  content: " ";
-  position: absolute;
-  top: 2000px;
-  width: 1px;
-  height: 1px;
-  background: transparent;
-  box-shadow: multiple-box-shadow(700);
+  animation-duration: 5s;
 }
 
 .stars2 {
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 2px;
   height: 2px;
-  background: transparent;
   box-shadow: multiple-box-shadow(200);
-  animation: animStar 250s linear infinite;
-}
-
-.stars2:after {
-  content: " ";
-  position: absolute;
-  top: 2000px;
-  width: 2px;
-  height: 2px;
-  background: transparent;
-  box-shadow: multiple-box-shadow(200);
+  animation-duration: 7s;
 }
 
 .stars3 {
-  position: absolute;
-  top: 0;
-  left: 0;
   width: 3px;
   height: 3px;
-  background: transparent;
   box-shadow: multiple-box-shadow(100);
-  animation: animStar 300s linear infinite;
-}
-
-.stars3:after {
-  content: " ";
-  position: absolute;
-  top: 2000px;
-  width: 3px;
-  height: 3px;
-  background: transparent;
-  box-shadow: multiple-box-shadow(100);
+  animation-duration: 9s;
 }
