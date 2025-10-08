@@ -1,13 +1,12 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Linkedin, Github } from "lucide-react";
-import Image from "next/image";
 
 export function HeroSection() {
   return (
     <section id="home" className="relative h-screen flex items-center justify-center text-center overflow-hidden">
       <div className="container mx-auto px-4 z-10 flex flex-col items-center">
         
-        <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-fade-in-down">
+        <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-name-glow">
           Panaganti Rohit
         </h1>
         <p className="text-xl md:text-2xl text-foreground/80 font-medium mb-8">
