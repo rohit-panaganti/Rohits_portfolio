@@ -32,7 +32,8 @@ export function SkillsSection() {
             {skills.map((skill, index) => (
               <Badge
                 key={index}
-                className="px-6 py-3 text-base font-medium border-accent/30 bg-accent/10 text-accent transition-all hover:bg-accent/20"
+                style={{ animationDelay: `${index * 150}ms` }}
+                className="px-6 py-3 text-base font-medium border-accent/30 bg-accent/10 text-accent transition-all hover:bg-accent/20 animate-sparkle-glow"
               >
                 {skill}
               </Badge>

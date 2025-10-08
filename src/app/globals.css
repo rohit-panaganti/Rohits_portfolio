@@ -110,3 +110,12 @@
   z-index: 2;
   animation: move-twink-back 400s linear infinite;
 }
+
+@keyframes sparkle-glow {
+  0%, 100% {
+    box-shadow: 0 0 4px 1px hsl(var(--accent) / 0.1);
+  }
+  50% {
+    box-shadow: 0 0 10px 3px hsl(var(--accent) / 0.3);
+  }
+}
