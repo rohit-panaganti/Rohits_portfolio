@@ -33,7 +33,7 @@ export function SkillsSection() {
               <Badge
                 key={index}
                 style={{ animationDelay: `${index * 150}ms` }}
-                className="px-6 py-3 text-base font-medium border-accent/30 bg-accent/10 text-accent transition-all hover:bg-accent/20 animate-sparkle-glow"
+                className="px-6 py-3 text-base font-medium border-accent/30 bg-accent/10 text-accent transition-all hover:bg-accent/20 hover:scale-105 animate-sparkle-glow"
               >
                 {skill}
               </Badge>
