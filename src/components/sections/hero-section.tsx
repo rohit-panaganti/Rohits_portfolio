@@ -10,7 +10,7 @@ export function HeroSection() {
         <div className="profile-image-container">
           <div className="profile-image-wrapper">
             <Image
-              src="https://picsum.photos/seed/professional-man/224/224"
+              src="https://storage.googleapis.com/aai-studio-classic-pic-prod/9c55b6c3-f09b-449b-98f5-41a467493a38.jpeg"
               alt="Panaganti Rohit"
               width={224}
               height={224}
