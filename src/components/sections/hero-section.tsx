@@ -17,10 +17,10 @@ export function HeroSection() {
         </p>
         <div className="flex items-center justify-center gap-4">
           <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-            <Link href="mailto:rohitpanaganti123@gmail.com">
+            <a href="mailto:rohitpanaganti123@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
               Email Me
-            </Link>
+            </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
             <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer">

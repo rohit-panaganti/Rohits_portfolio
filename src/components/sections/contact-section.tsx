@@ -18,10 +18,10 @@ export function ContactSection() {
             I'm currently open to new opportunities. Feel free to reach out if you have a question or just want to connect.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-8 mb-8">
-            <Link href="mailto:rohitpanaganti123@gmail.com" className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors">
+            <a href="mailto:rohitpanaganti123@gmail.com" className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors">
               <Mail className="w-5 h-5"/> 
               <span>rohitpanaganti123@gmail.com</span>
-            </Link>
+            </a>
             <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors">
               <Linkedin className="w-5 h-5"/>
               <span>LinkedIn</span>
