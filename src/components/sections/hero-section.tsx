@@ -10,13 +10,13 @@ export function HeroSection() {
         <div className="profile-image-container">
           <div className="profile-image-wrapper">
             <Image
-              src="https://picsum.photos/seed/rohit/224/224"
+              src="https://picsum.photos/seed/professional-man/224/224"
               alt="Panaganti Rohit"
               width={224}
               height={224}
               className="profile-image"
               priority
-              data-ai-hint="profile man"
+              data-ai-hint="professional man"
             />
           </div>
         </div>
