@@ -7,20 +7,6 @@ export function HeroSection() {
     <section id="home" className="relative h-screen flex items-center justify-center text-center overflow-hidden">
       <div className="container mx-auto px-4 z-10 flex flex-col items-center">
         
-        <div className="profile-image-container">
-          <div className="profile-image-wrapper">
-            <Image
-              src="https://storage.googleapis.com/aai-studio-classic-pic-prod/9c55b6c3-f09b-449b-98f5-41a467493a38.jpeg"
-              alt="Panaganti Rohit"
-              width={224}
-              height={224}
-              className="profile-image"
-              priority
-              data-ai-hint="professional man"
-            />
-          </div>
-        </div>
-
         <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-fade-in-down">
           Panaganti Rohit
         </h1>
