@@ -10,7 +10,7 @@ export function HeroSection() {
         <div className="profile-image-container">
           <div className="profile-image-wrapper">
             <Image
-              src="/_next/image?url=%2F%2Fimages.ctfassets.net%2Fp2754ciy9v9c%2F3L03p5P88lW9M4Z2v2C44B%2F807f74812f275e64bd1137a2472d0752%2F62c3e1b73280175b08595995e86561f7f98a2e1d71626f21a5b822e03a0a4c51.png&w=256&q=75"
+              src="https://picsum.photos/seed/rohit/224/224"
               alt="Panaganti Rohit"
               width={224}
               height={224}
