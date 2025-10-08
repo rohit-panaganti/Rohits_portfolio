@@ -6,6 +6,7 @@ import { ProjectsSection } from '@/components/sections/projects-section';
 import { SkillsSection } from '@/components/sections/skills-section';
 import { CertificationsSection } from '@/components/sections/certifications-section';
 import { ContactSection } from '@/components/sections/contact-section';
+import { InternshipsSection } from '@/components/sections/internships-section';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <AboutSection />
+        <InternshipsSection />
         <ProjectsSection />
         <SkillsSection />
         <CertificationsSection />
