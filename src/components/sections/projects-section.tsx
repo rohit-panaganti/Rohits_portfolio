@@ -3,18 +3,18 @@ import { Badge } from "@/components/ui/badge";
 const projects = [
   {
     title: 'Social Distancing Detector',
-    description: 'A deep learning model to monitor and enforce social distancing in real-time video feeds using object detection.',
+    description: 'Designed and Developed for ensuring the Social Distancing protocol in public places and workplaces. It monitors whether people are keeping a safe distance from each other by analyzing real-time video streams from a camera.',
     tags: ['Python', 'OpenCV', 'YOLO', 'Deep Learning'],
   },
   {
-    title: 'Face Mask Detection',
-    description: 'Developed a system to detect whether a person is wearing a face mask, utilizing MobileNetV2 for high accuracy on lightweight devices.',
-    tags: ['Python', 'OpenCV', 'MobileNetV2', 'TensorFlow'],
+    title: 'RBAC-based Food Ordering System',
+    description: 'Developed a food ordering system with Role-Based Access Control (RBAC), allowing users to order food items while managing different user roles (admin, customer). The system features a dynamic menu, user authentication, and role-based access to features like order management and menu updates.',
+    tags: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'JWT', 'Docker', 'HTML', 'CSS'],
   },
   {
-    title: 'Price Tracker with Alerts',
-    description: 'An automated tool to track product prices on e-commerce sites and send email/SMS notifications on price drops.',
-    tags: ['BeautifulSoup', 'Requests', 'Keepa API', 'Twilio'],
+    title: 'Lung Cancer Detection Using CT Scans',
+    description: 'Prepared 3D CT scan images and utilized 3D Convolutional Neural Networks (3D CNNs) to detect nodules suggestive of cancer. Achieved high sensitivity by using cross-validation and extensive tuning of model hyperparameters.',
+    tags: ['Python', '3D CNNs', 'TensorFlow', 'Keras'],
   },
 ];
 
