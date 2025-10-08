@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 270 57% 4%;
+    --background: 0 0% 0%;
     --foreground: 0 0% 98%;
     --card: 270 57% 4%;
     --card-foreground: 0 0% 98%;
@@ -32,7 +32,7 @@
   }
 
   .dark {
-    --background: 270 57% 4%;
+    --background: 0 0% 0%;
     --foreground: 0 0% 98%;
     --card: 270 57% 4%;
     --card-foreground: 0 0% 98%;
@@ -91,7 +91,7 @@
   height: 1px;
   background: transparent;
   box-shadow: multiple-box-shadow(700);
-  animation: animStar 50s linear infinite;
+  animation: animStar 150s linear infinite;
 }
 
 #stars:after {
@@ -109,7 +109,7 @@
   height: 2px;
   background: transparent;
   box-shadow: multiple-box-shadow(200);
-  animation: animStar 100s linear infinite;
+  animation: animStar 200s linear infinite;
 }
 
 #stars2:after {
@@ -127,7 +127,7 @@
   height: 3px;
   background: transparent;
   box-shadow: multiple-box-shadow(100);
-  animation: animStar 150s linear infinite;
+  animation: animStar 250s linear infinite;
 }
 
 #stars3:after {
