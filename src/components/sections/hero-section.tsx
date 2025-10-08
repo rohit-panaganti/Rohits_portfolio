@@ -16,19 +16,19 @@ export function HeroSection() {
           Passionate about building innovative solutions and leveraging technology to solve real-world problems.
         </p>
         <div className="flex items-center justify-center gap-4">
-          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
+          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
             <a href="mailto:rohitpanaganti123@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
               Email Me
             </a>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
+          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
             <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="mr-2 h-4 w-4" />
               LinkedIn
             </Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
+          <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
             <Link href="https://github.com/rohit-panaganti" target="_blank" rel="noopener noreferrer">
               <Github className="mr-2 h-4 w-4" />
               GitHub
