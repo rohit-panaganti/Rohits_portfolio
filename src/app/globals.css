@@ -69,62 +69,44 @@
 }
 
 /* Animated Stars Background */
-@function multiple-box-shadow($n) {
-  $value: '#{random(2000)}px #{random(2000)}px #FFF';
-  @for $i from 2 through $n {
-    $value: '#{$value} , #{random(2000)}px #{random(2000)}px #FFF';
-  }
-  @return unquote($value);
-}
-
 .stars-container {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 100vh;
   z-index: -10;
   overflow: hidden;
-  background-color: #000;
+  background: black;
 }
 
-@keyframes animStar {
+@keyframes move-twink-back {
   from {
-    opacity: 0;
+    background-position: 0 0;
   }
   to {
-    opacity: 1;
+    background-position: -10000px 5000px;
   }
 }
 
-.stars, .stars2, .stars3 {
+.stars, .twinkling {
   position: absolute;
   top: 0;
   left: 0;
-  background: transparent;
-  animation-name: animStar;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .stars {
-  width: 1px;
-  height: 1px;
-  box-shadow: multiple-box-shadow(700);
-  animation-duration: 5s;
+  background: #000 url(https://www.wearewebstars.com/assets/images/stars.png) repeat top center;
+  z-index: 1;
 }
 
-.stars2 {
-  width: 2px;
-  height: 2px;
-  box-shadow: multiple-box-shadow(200);
-  animation-duration: 7s;
-}
-
-.stars3 {
-  width: 3px;
-  height: 3px;
-  box-shadow: multiple-box-shadow(100);
-  animation-duration: 9s;
+.twinkling {
+  background: transparent url(https://www.wearewebstars.com/assets/images/twinkling.png) repeat top center;
+  z-index: 2;
+  animation: move-twink-back 200s linear infinite;
 }
