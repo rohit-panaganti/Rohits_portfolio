@@ -22,7 +22,7 @@ export function ContactSection() {
               <Mail className="w-5 h-5"/> 
               <span>rohitpanaganti123@gmail.com</span>
             </Link>
-            <Link href="https://www.linkedin.com/in/panaganti-rohit-b0161a221/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors">
+            <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors">
               <Linkedin className="w-5 h-5"/>
               <span>LinkedIn</span>
             </Link>

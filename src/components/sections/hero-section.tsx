@@ -23,7 +23,7 @@ export function HeroSection() {
             </Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent">
-            <Link href="https://www.linkedin.com/in/panaganti-rohit-b0161a221/" target="_blank" rel="noopener noreferrer">
+            <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="mr-2 h-4 w-4" />
               LinkedIn
             </Link>
