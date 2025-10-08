@@ -10,12 +10,13 @@ export function HeroSection() {
         <div className="profile-image-container">
           <div className="profile-image-wrapper">
             <Image
-              src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/chat_sessions/a1e8a474-0466-4f40-bd4e-862d73359d9c/1/image.png"
+              src="https://picsum.photos/seed/rohit/224/224"
               alt="Panaganti Rohit"
               width={224}
               height={224}
               className="profile-image"
               priority
+              data-ai-hint="profile man"
             />
           </div>
         </div>
