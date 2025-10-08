@@ -7,7 +7,7 @@ export function HeroSection() {
       <div className="container mx-auto px-4 z-10 flex flex-col items-center">
         
         <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-name-glow">
-          Panaganti Rohit
+          PANAGANTI ROHIT
         </h1>
         <p className="text-xl md:text-2xl text-foreground/80 font-medium mb-8">
           Computer Science Graduate | Software Developer
