@@ -1,11 +1,25 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Linkedin, Github } from "lucide-react";
-import Link from "next/link";
+import Image from "next/image";
 
 export function HeroSection() {
   return (
     <section id="home" className="relative h-screen flex items-center justify-center text-center overflow-hidden">
-      <div className="container mx-auto px-4 z-10">
+      <div className="container mx-auto px-4 z-10 flex flex-col items-center">
+        
+        <div className="profile-image-container">
+          <div className="profile-image-wrapper">
+            <Image
+              src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/chat_sessions/a1e8a474-0466-4f40-bd4e-862d73359d9c/1/image.png"
+              alt="Panaganti Rohit"
+              width={224}
+              height={224}
+              className="profile-image"
+              priority
+            />
+          </div>
+        </div>
+
         <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-fade-in-down">
           Panaganti Rohit
         </h1>
@@ -23,16 +37,16 @@ export function HeroSection() {
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
-            <Link href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/rohit-panaganti-0200a0244/" target="_blank" rel="noopener noreferrer">
               <Linkedin className="mr-2 h-4 w-4" />
               LinkedIn
-            </Link>
+            </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
-            <Link href="https://github.com/rohit-panaganti" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/rohit-panaganti" target="_blank" rel="noopener noreferrer">
               <Github className="mr-2 h-4 w-4" />
               GitHub
-            </Link>
+            </a>
           </Button>
         </div>
       </div>
