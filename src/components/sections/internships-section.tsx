@@ -10,7 +10,7 @@ const internships = [
   {
     role: "Internship as Full Stack Developer",
     company: "xnode",
-    period: "Jan 2024 - Dec 2024",
+    period: "Jan 2025 - May 2025",
     tasks: [
       "Design and develop scalable user interfaces using Angular frameworks for the xnode Platform.",
       "Build and integrate backend services and modules using NodeJS and Python Fast API to support the Agentic workflow automation process.",
@@ -19,7 +19,7 @@ const internships = [
   {
     role: "Java Developer",
     company: "HCL",
-    period: "Jan 2025 - May 2025",
+    period: "Jan 2024 - Dec 2024",
     tasks: [
       "Implemented RESTful APIs and microservices",
       "Integrated backend services with various databases using Hibernate",
