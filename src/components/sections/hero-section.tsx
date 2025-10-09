@@ -29,7 +29,7 @@ export function HeroSection() {
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
-            <a href="https://github.com/rohit-panaganti" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/krishnabujagouni" target="_blank" rel="noopener noreferrer">
               <Github className="mr-2 h-4 w-4" />
               GitHub
             </a>
