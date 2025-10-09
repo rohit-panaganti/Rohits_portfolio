@@ -23,7 +23,7 @@ export function PageHeader() {
       <div className="container mx-auto flex h-14 max-w-screen-2xl items-center px-4">
         <Link href="#" className="mr-6 flex items-center space-x-2">
           <Star className="h-6 w-6 text-accent" />
-          <span className="font-bold">Rohit's Cosmos</span>
+          <span className="font-bold">Krishna's Portfolio</span>
         </Link>
         
         <nav className="hidden md:flex flex-1 items-center space-x-6 text-sm font-medium">
@@ -49,7 +49,7 @@ export function PageHeader() {
             <SheetContent side="left" className="pr-0">
               <Link href="#" className="mr-6 flex items-center space-x-2 mb-6" onClick={() => setIsSheetOpen(false)}>
                 <Star className="h-6 w-6 text-accent" />
-                <span className="font-bold">Rohit's Cosmos</span>
+                <span className="font-bold">Krishna's Portfolio</span>
               </Link>
               <div className="flex flex-col space-y-3">
                 {navLinks.map((link) => (

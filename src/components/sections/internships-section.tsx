@@ -8,21 +8,29 @@ const SectionTitle = ({ children }: { children: React.ReactNode }) => (
 
 const internships = [
   {
-    role: "Internship as Full Stack Developer",
-    company: "xnode",
-    period: "Jan 2024 - Dec 2024",
+    role: "Artificial Intelligence Intern (AI Agent Developer)",
+    company: "CrewAI",
+    period: "Ongoing",
     tasks: [
-      "Design and develop scalable user interfaces using Angular frameworks for the xnode Platform.",
-      "Build and integrate backend services and modules using NodeJS and Python Fast API to support the Agentic workflow automation process.",
+      "Developed and deployed multi-agent systems using CrewAI for agentic task execution, including tool-based workflows and intelligent decision-making.",
+      "Designed and maintained Retrieval-Augmented Generation (RAG) pipelines for document-grounded reasoning and LLM response accuracy.",
+      "Integrated third-party LLM APIs (OpenAI, Gemini, Ollama, NVIDIA) and optimized workflows for performance and compliance.",
     ],
   },
   {
-    role: "Java Developer",
-    company: "HCL",
-    period: "Jan 2025 - May 2025",
+    role: "Elanah.AI Training Intern (Military and Veteran Community Focus)",
+    company: "Elanah.AI",
+    period: "Ongoing",
     tasks: [
-      "Implemented RESTful APIs and microservices",
-      "Integrated backend services with various databases using Hibernate",
+      "Applied Reinforcement Learning with Human Feedback (RLHF) methods to ensure AI responses were appropriate and aligned with responsible AI principles.",
+    ],
+  },
+  {
+    role: "Salesforce Developer Virtual Internship",
+    company: "Salesforce",
+    period: "Completed",
+    tasks: [
+      "Automated business processes and optimized workflows using Salesforce tools, demonstrating strong problem-solving and communication skills.",
     ],
   },
 ];
@@ -55,8 +63,8 @@ export function InternshipsSection() {
       <div className="container mx-auto px-4">
         <SectionTitle>Internships</SectionTitle>
         <div className="max-w-4xl mx-auto space-y-8">
-          {internships.map((internship) => (
-            <InternshipCard key={internship.company} {...internship} />
+          {internships.map((internship, index) => (
+            <InternshipCard key={index} {...internship} />
           ))}
         </div>
       </div>

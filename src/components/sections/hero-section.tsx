@@ -7,17 +7,17 @@ export function HeroSection() {
       <div className="container mx-auto px-4 z-10 flex flex-col items-center">
         
         <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white to-accent mb-4 animate-name-glow">
-          PANAGANTI ROHIT
+          KRISHNA PRASAD GOUD BUJAGOUNI
         </h1>
         <p className="text-xl md:text-2xl text-foreground/80 font-medium mb-8">
-          Computer Science Graduate | Software Developer
+          AI and ML Software Engineer
         </p>
         <p className="max-w-2xl mx-auto text-foreground/60 mb-12">
-          Passionate about building innovative solutions and leveraging technology to solve real-world problems.
+          Passionate about agent lifecycle management, responsible AI, and building enterprise-scale intelligent platforms.
         </p>
         <div className="flex items-center justify-center gap-4">
           <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/10 hover:text-accent transition-all hover:scale-105">
-            <a href="mailto:rohitpanaganti123@gmail.com">
+            <a href="mailto:krishnabujagouni@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
               Email Me
             </a>

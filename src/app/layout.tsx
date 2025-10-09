@@ -4,8 +4,8 @@ import { BackgroundStars } from '@/components/background-stars';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "Rohit's Cosmos Portfolio",
-  description: 'Portfolio of Panaganti Rohit, a Computer Science graduate and Software Developer.',
+  title: "Krishna Prasad Goud Bujagouni's Portfolio",
+  description: 'Portfolio of Krishna Prasad Goud Bujagouni, an AI and ML Software Engineer.',
 };
 
 export default function RootLayout({

@@ -2,19 +2,29 @@ import { Badge } from "@/components/ui/badge";
 
 const projects = [
   {
-    title: 'Social Distancing Detector',
-    description: 'Designed and Developed for ensuring the Social Distancing protocol in public places and workplaces. It monitors whether people are keeping a safe distance from each other by analyzing real-time video streams from a camera.',
-    tags: ['Python', 'OpenCV', 'YOLO', 'Deep Learning'],
+    title: 'Retrieval-Augmented Generation (RAG) SDK with CrewAI',
+    description: 'Designed and implemented a modular RAG pipeline as a reusable SDK for developers to integrate document ingestion, retrieval, and semantic search directly into their agentic workflows. Supports document ingestion and retrieval both via: FastAPI endpoints for service-based integration and Python SDK methods for direct use in pipelines and agentic workflows.',
+    tags: ['Python', 'FastAPI', 'SDK', 'CrewAI', 'RAG'],
   },
   {
-    title: 'RBAC-based Food Ordering System',
-    description: 'Developed a food ordering system with Role-Based Access Control (RBAC), allowing users to order food items while managing different user roles (admin, customer). The system features a dynamic menu, user authentication, and role-based access to features like order management and menu updates.',
-    tags: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'JWT', 'Docker', 'HTML', 'CSS'],
+    title: 'Agentic AI Mall Navigator Crew',
+    description: 'Engineered an AI-driven mall navigation agent leveraging CrewAI multi-agent orchestration, integrating EasyOCR for text + bounding box extraction from mall maps. Developed modular CrewAI tools (OCR, graph builder, pathfinder) with JSON-based outputs, enabling scalable multi-agent workflow and natural language navigation guidance.',
+    tags: ['CrewAI', 'EasyOCR', 'JSON', 'AI Agent', 'Orchestration'],
   },
   {
-    title: 'Lung Cancer Detection Using CT Scans',
-    description: 'Prepared 3D CT scan images and utilized 3D Convolutional Neural Networks (3D CNNs) to detect nodules suggestive of cancer. Achieved high sensitivity by using cross-validation and extensive tuning of model hyperparameters.',
-    tags: ['Python', '3D CNNs', 'TensorFlow', 'Keras'],
+    title: 'Detection of COVID-19 using Chest X-Rays with Machine Learning',
+    description: 'Developed an end-to-end machine learning pipeline to detect COVID-19 infections from chest X-ray images using Convolutional Neural Networks (CNNs). Preprocessed and augmented a dataset of over 10,000 chest X-ray images to increase variation and prevent overfitting. Trained a CNN model to achieve an accuracy of 92% on the test set.',
+    tags: ['Python', 'CNN', 'TensorFlow', 'Keras', 'Machine Learning'],
+  },
+  {
+    title: 'COVID-19 Data Analysis and Visualization',
+    description: 'Conducted exploratory data analysis (EDA) using Python libraries like Pandas and NumPy to identify patterns, outliers, and correlations within the dataset. Created interactive visualizations using Matplotlib to identify patterns, outliers, and correlations, showcasing strong data analysis and statistical modeling skills.',
+    tags: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Data Analysis'],
+  },
+  {
+    title: 'Accessing Phone in Emergency using Android Studio',
+    description: 'Developed an Android application that enables remote access to a user\'s phone data and location tracking in emergency situations. The app allows authorized contacts to retrieve critical information like contacts, location coordinates, and other data by sending a predefined SMS command. Implemented robust user authentication.',
+    tags: ['Android Studio', 'Java', 'XML', 'SMS', 'Authentication'],
   },
 ];
 
@@ -24,7 +34,7 @@ const SectionTitle = ({ children }: { children: React.ReactNode }) => (
   </h2>
 );
 
-const ProjectCard = ({ title, description, tags }: { title: string, description: string, tags: string[] }) => (
+const ProjectCard = ({ title, description, tags }: { title: string, description:string, tags: string[] }) => (
   <div className="bg-primary/10 backdrop-blur-md border border-primary/20 rounded-2xl p-6 shadow-lg h-full flex flex-col transition-all duration-300 hover:border-accent/50 hover:shadow-accent/20 hover:shadow-2xl hover:-translate-y-2">
     <h3 className="text-xl font-semibold mb-3 text-foreground">{title}</h3>
     <p className="text-foreground/70 mb-4 flex-grow">{description}</p>
