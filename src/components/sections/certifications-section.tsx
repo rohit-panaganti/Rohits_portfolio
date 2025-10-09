@@ -7,10 +7,8 @@ const SectionTitle = ({ children }: { children: React.ReactNode }) => (
 );
 
 const certifications = [
-  'Pearson Certified',
-  'AC Moore Certified',
-  'SQL (HackerRank)',
-  'Python (HackerRank)',
+  'Salesforce Developer Virtual Internship - Salesforce',
+  'Machine learning with python - Internshala',
 ];
 
 export function CertificationsSection() {
@@ -19,7 +17,7 @@ export function CertificationsSection() {
       <div className="container mx-auto px-4">
         <SectionTitle>Certifications</SectionTitle>
         <div className="max-w-4xl mx-auto bg-primary/10 backdrop-blur-md border border-primary/20 rounded-2xl p-8 shadow-2xl">
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+          <ul className="grid grid-cols-1 md:grid-cols-1 gap-x-8 gap-y-4">
             {certifications.map((cert, index) => (
               <li key={index} className="flex items-center gap-3">
                 <Award className="h-5 w-5 text-accent flex-shrink-0" />
